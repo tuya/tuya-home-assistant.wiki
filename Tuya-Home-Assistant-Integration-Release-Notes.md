@@ -25,7 +25,7 @@ New IoT projects created after 2021-05-21 must use v1.3 or later version as the 
 ### New Features
 
 - Replace print with python logging
-- Update tuya-iot-python-sdk to 0.3.0
+- Update [tuya-iot-python-sdk](https://github.com/tuya/tuya-iot-python-sdk/releases) to 0.3.0
 
 <div>
         &copy; 2014 - 2021 Tuya Inc. All Rights Reserved.
