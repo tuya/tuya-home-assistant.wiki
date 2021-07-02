@@ -6,7 +6,7 @@
 
 ### Important Notes
 
-New IoT projects created after 2021-05-21 must use v1.3 or later version as the Tuya Open API sign algorithm is updated.
+New IoT projects created after 2021-06-30 must use v1.3 or later version as the Tuya Open API sign algorithm is updated.
 
 ### Supported New Products
 
