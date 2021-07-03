@@ -16,7 +16,7 @@ New IoT projects created after 2021-06-30 must use v1.3 or later version as the 
 
 ### Fixed Issues
 
-- Support current, power, voltage on some device, like socket, power strip and switch [#17](https://github.com/tuya/tuya-home-assistant/issues/17)
+- Support current, power, voltage on some devices, like socket, power strip and switch [#17](https://github.com/tuya/tuya-home-assistant/issues/17)
 - Support vacuum [#9](https://github.com/tuya/tuya-home-assistant/issues/9)
 - Support Thermostat [#7](https://github.com/tuya/tuya-home-assistant/issues/7)
 - Support Pet Water Feeder [#23](https://github.com/tuya/tuya-home-assistant/issues/23)
