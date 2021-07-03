@@ -52,7 +52,7 @@ First, get the logs according to [How to get logs](https://github.com/tuya/tuya-
 ## II. Finding category support
 ### 2.1 Tuya device category Instruction Set
 Get `"category": "cz"` from the log, I learn that my socket is in the category defined by Tuya as cz.
-Go to the [Tuya developer website](https://developer.tuya.com/en/docs/iot/standarddescription?id=K9i5ql6waswzq) to find the Instruction set corresponding to the cz category
+Go to the [Tuya developer website](https://developer.tuya.com/en/docs/iot/standarddescription?id=K9i5ql6waswzq&_source=523ce082061eb112a40973f8bbc6908b) to find the Instruction set corresponding to the cz category
 
 <img src="https://images.tuyacn.com/smart/hass/hass_driver_1.png" width="30%">
 
