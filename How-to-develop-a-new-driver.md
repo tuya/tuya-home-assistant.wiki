@@ -1,7 +1,7 @@
-# How to develop a new driver
-For example, I want my socket called "Living Room Socket" to work in tuya v2.
-## I. Getting information about the device
-First, get the logs according to [How to get logs](https://github.com/tuya/tuya-home-assistant/wiki/How-to-get-the-log) and look up "living room socket" in the logs to get information about the information about the device, such as
+# How to develop a new driver.
+For example, I want my socket called "Living Room Socket" to work in Tuya v2.
+## I. Getting information about the device.
+First, get the logs according to [How to get logs](https://github.com/tuya/tuya-home-assistant/wiki/How-to-get-the-log) and look up "living room socket" in the logs to get information about the device, such as
 ```json
 {
       "active_time": 1623229189,
@@ -49,10 +49,10 @@ First, get the logs according to [How to get logs](https://github.com/tuya/tuya-
       "uuid": "65015854bcddc21a9073"
     }
 ```
-## II. Finding category support
-### 2.1 Tuya device category Instruction Set
+## II. Finding category support.
+### 2.1 Tuya device category Instruction Set.
 Get `"category": "cz"` from the log, I learn that my socket is in the category defined by Tuya as cz.
-Go to the [Tuya developer website](https://developer.tuya.com/en/docs/iot/standarddescription?id=K9i5ql6waswzq&_source=523ce082061eb112a40973f8bbc6908b) to find the Instruction set corresponding to the cz category
+Go to the [Tuya developer website](https://developer.tuya.com/en/docs/iot/standarddescription?id=K9i5ql6waswzq&_source=523ce082061eb112a40973f8bbc6908b) to find the Instruction set corresponding to the cz category.
 
 <img src="https://images.tuyacn.com/smart/hass/hass_driver_1.png" width="30%">
 
@@ -135,7 +135,7 @@ From the Entity documentation for Home Assistant Switch, you can see that the Pr
 
 <img src="https://images.tuyacn.com/smart/hass/hass_driver_2.png" width="50%">
 
-The effect is to represent the socket switch, check the socket corresponding to the Tuya category cz corresponding to the device command set to know the dp code "switch" represents the socket switch, and according to the device information in the status
+It's used to indicate the on/off status of the socket. You can find that the corresponding Tuya category code of sockets is "cz", and the DP code to control the switch state in the instruction set is "switch". You can also find the code "switch" in the status section of the log. 
 ```json
 "status": [
         {
@@ -160,8 +160,8 @@ The effect is to represent the socket switch, check the socket corresponding to 
         }
       ]
 ```
-It is known that the dp code "switch" exists in the status of this device, so
-Define `DPCODE_SWITCH` as the switch dp code and rewrite the method is_on:
+It is known that the DP code "switch" exists in the status of this device, so
+Define `DPCODE_SWITCH` as the switch DP code and rewrite the method is_on:
 ```python
     @property
     def is_on(self) -> bool:
@@ -174,7 +174,7 @@ The Methods that need to be rewritten can be viewed in the Entity documentation 
 
 <img src="https://images.tuyacn.com/smart/hass/hass_driver_3.png" width="50%">
 
- turn_on and turn_off, to implement the socket switch action, check the socket corresponding Tuya category cz corresponding device Instruction set to know the dp code "switch" is used for the socket switch action, and get the device set information of the device from the log
+The "turn_on" and "turn_off" methods are used to turn on and turn off the socket. You can find its Tuya category code is "cz" and the DP code to control the switch state is "switch", and get the device set information of the device from the log.
 ```json
  "result": {
     "category": "cz",
@@ -222,7 +222,7 @@ The Methods that need to be rewritten can be viewed in the Entity documentation 
   "t": 1625105881348
 }
 ```
-We know that there is a dp code "switch" in the functions of this device, so
+We know that there is a DP code "switch" in the functions of this device, so
 reuse `DPCODE_SWITCH`, rewrite methods turn_on and turn_off
 
 ```python
@@ -236,6 +236,6 @@ def turn_off(self, **kwargs: Any) -> None:
 ```
 Now we have finished writing the socket driver.
 ### 3.4 Debugging
-Debug by enable the tuya_v2 log.
+Debug by enabling the tuya_v2 log.
 ## IV. Reference code
 https://github.com/tuya/tuya-home-assistant/blob/master/custom_components/tuya_v2/switch.py
