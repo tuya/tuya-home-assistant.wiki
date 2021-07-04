@@ -1,3 +1,24 @@
+## V1.3.1
+
+### Release Date
+
+2021.07.04
+
+### New Supported Products
+
+- Circuit Breaker (dlq)
+- Luminance Sensor (ldcg)
+
+### Fixed Issues
+
+- Fixed the issue where contact sensors cannot be added. [14](https://github.com/tuya/tuya-home-assistant/issues/14)[37](https://github.com/tuya/tuya-home-assistant/issues/37)
+- Fixed the issues where some color lights cannot be turned on. [42](https://github.com/tuya/tuya-home-assistant/issues/42)
+- Fixed the issues where some humidifiers cannot work correctly. [36](https://github.com/tuya/tuya-home-assistant/issues/41)
+
+### New Features
+
+- Removed the **Region** field that is previously required when you set up your Tuya credential.
+
 ## V1.3
 
 ### Release Date
@@ -10,9 +31,9 @@ New IoT projects created after 2021-06-30 must use v1.3 or later version as the 
 
 ### Supported New Products
 
-- cwysj: Pet water feeder
-- sd: Robot Vaccum
-- wk: Thermostat
+- Pet water feeder (cwysj)
+- Robot Vaccum (sd)
+- Thermostat (wk)
 
 ### Fixed Issues
 
