@@ -13,6 +13,7 @@
  <tr><td>&nbsp;</td><td>pc</td><td>Power Strip</td><td>1.1</td></tr>
  <tr><td>&nbsp;</td><td>clkg</td><td>Curtain Switch</td><td>1.1</td></tr>
  <tr><td>&nbsp;</td><td>wk</td><td>Thermostat</td><td>1.3</td></tr>
+ <tr><td>&nbsp;</td><td>dlq</td><td>Circuit Breaker</td><td>1.3.1</td></tr>
  <tr><td>Security & Sensors</td><td>wsdcg</td><td>Temperature and Humidity Sensor</td><td>1.2</td></tr>
  <tr><td>&nbsp;</td><td>mcs</td><td>Door Window Sensor</td><td>1.2</td></tr>
  <tr><td>&nbsp;</td><td>ywbj</td><td>Somke Detector</td><td>1.2</td></tr>
@@ -22,6 +23,7 @@
  <tr><td>&nbsp;</td><td>pm2.5</td><td>PM2.5 Sensor</td><td>1.2</td></tr>
  <tr><td>&nbsp;</td><td>hps</td><td>Human Presence Sensor</td><td>1.2</td></tr>
  <tr><td>&nbsp;</td><td>sos</td><td>Emergency Button</td><td>1.2</td></tr>
+ <tr><td>&nbsp;</td><td>ldcg</td><td>Luminance Sensor</td><td>1.3.1</td></tr>
  <tr><td>Lighting</td><td>dj</td><td>Light</td><td>1.0</td></tr>
  <tr><td>&nbsp;</td><td>dd</td><td>Light Strip</td><td>1.1</td></tr>
  <tr><td>&nbsp;</td><td>fwl</td><td>Ambient light</td><td>1.1</td></tr>
