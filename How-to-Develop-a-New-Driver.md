@@ -239,3 +239,5 @@ Now we have finished writing the socket driver.
 Debug by enabling the tuya_v2 log.
 ## IV. Reference code
 https://github.com/tuya/tuya-home-assistant/blob/master/custom_components/tuya_v2/switch.py
+## V. Reference documents
+Tuya DP Code Data Type and Value Constraint: https://developer.tuya.com/en/docs/iot/datatypedescription?id=K9i5ql2jo7j1k
