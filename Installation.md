@@ -1,5 +1,3 @@
-## Installation
-
 ### 1. Home Assistant Installation
 
 Please refer to the [Home Assistant Official Installation](https://www.home-assistant.io/installation/) documentation to install **Home Assistant Core**.
