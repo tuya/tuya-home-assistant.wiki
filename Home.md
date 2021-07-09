@@ -14,8 +14,8 @@ In this wiki, we will show you the procedure of installing and using Tuya v2, an
 </thead>
 <tbody>
   <tr>
-    <td rowspan="2">Prerequistes</td>
-    <td><a href="https://github.com/tuya/tuya-home-assistant/wiki/Tuya-IoT-Platform-Configuration-Guide-Using-Smart-Home-PaaS" target="_blank" rel="noopener noreferrer">Create a Cloud Project and subscribe APIs on the Tuya IoT Platform</a></td>
+    <td rowspan="2">Preparation</td>
+    <td><a href="https://developer.tuya.com/en/docs/iot/Platform_Configuration_smarthome?id=Kamcgamwoevrx" target="_blank" rel="noopener noreferrer">Create a Cloud Project and subscribe APIs on the Tuya IoT Platform</a></td>
   </tr>
   <tr>
     <td><a href="https://github.com/tuya/tuya-home-assistant/wiki/Installation" target="_blank" rel="noopener noreferrer">Install Home Assistant</a></td>
@@ -25,12 +25,8 @@ In this wiki, we will show you the procedure of installing and using Tuya v2, an
     <td><a href="https://github.com/tuya/tuya-home-assistant/wiki/Installation" target="_blank" rel="noopener noreferrer">Install Tuya v2</a></td>
   </tr>
   <tr>
-    <td>Use</td>
-    <td><a href="https://github.com/tuya/tuya-home-assistant/wiki/How-to-Use-Tuya-v2" target="_blank" rel="noopener noreferrer">How to use Tuya v2</a></td>
-  </tr>
-  <tr>
-    <td rowspan="6">Reference</td>
-    <td><a href="https://github.com/tuya/tuya-home-assistant/wiki/Tuya-v2-Release-Notes" target="_blank" rel="noopener noreferrer">Tuya v2 Release Notes</a></td>
+    <td rowspan="7">Reference</td>
+    <td><a href="https://github.com/tuya/tuya-home-assistant/wiki/Tuya-v2-Release-Notes" target="_blank" rel="noopener noreferrer">Tuya v2 Release Notes</a> </td>
   </tr>
   <tr>
     <td><a href="https://github.com/tuya/tuya-home-assistant/wiki/How-the-Integration-works" target="_blank" rel="noopener noreferrer">How does the Tuya v2 work</a></td>
@@ -46,6 +42,9 @@ In this wiki, we will show you the procedure of installing and using Tuya v2, an
   </tr>
   <tr>
     <td><a href="https://github.com/tuya/tuya-home-assistant/wiki/Set-up-Home-Assistant-on-a-Raspberry-Pi" target="_blank" rel="noopener noreferrer">Set up Home Assistant on a Raspberry Pi</a></td>
+  </tr>
+  <tr>
+    <td><a href="https://github.com/tuya/tuya-home-assistant/wiki/FAQs" target="_blank" rel="noopener noreferrer">FAQs</a></td>
   </tr>
 </tbody>
 </table>
