@@ -8,9 +8,13 @@ This topic describes how to use the new version of the Tuya Home Assistant integ
 4. Navigate to the **Integrations** tab, and click **ADD INTEGRATION**.
     <img src="https://airtake-public-data-1254153901.cos.ap-shanghai.myqcloud.com/content-platform/hestia/16220233086cbe9b608af.png" width="70%" alt="Add integration">
 5. Search for and install the **Tuya v2**.
+
     <img src="https://airtake-public-data-1254153901.cos.ap-shanghai.myqcloud.com/content-platform/hestia/162320853943fdfc9239d.png" width="50%" alt="Install Tuya integration">
+
 6. In the **Tuya Integration** window, select **Smart Home PaaS**.
+
     <img src="https://airtake-public-data-1254153901.cos.ap-shanghai.myqcloud.com/content-platform/hestia/16253075327a25e7f75f4.png" width="50%" alt="Smart Home">
+
 7. Complete Tuya credential. Check out the table below and enter each item.
    <img src="https://airtake-public-data-1254153901.cos.ap-shanghai.myqcloud.com/content-platform/hestia/1625307571eea67f6adf1.png" width="50%" alt="Smart Home">
 <span id="config"></span>
