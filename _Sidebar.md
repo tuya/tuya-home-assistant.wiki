@@ -12,4 +12,5 @@ Reference
 * [How to Develop a New Driver](https://github.com/tuya/tuya-home-assistant/wiki/How-to-Develop-a-New-Driver)
 * [How to Get the Log](https://github.com/tuya/tuya-home-assistant/wiki/How-to-Develop-a-New-Driver)
 * [Supported Device Categories](https://github.com/tuya/tuya-home-assistant/wiki/Supported-Device-Category)
+* [Set up Home Assistant on a Raspberry Pi](https://github.com/tuya/tuya-home-assistant/wiki/Set-up-Home-Assistant-on-a-Raspberry-Pi)
 * [FAQs](https://github.com/tuya/tuya-home-assistant/wiki/FAQs)
