@@ -66,8 +66,19 @@ See the following table and enter your Tuya credential.
 | Country Code | The country you select on logging in to Tuya Smart or Smart Life app.  |
 | Account | Tuya Smart or Smart Life app account. |
 | Password | The password of your app account. |
-
 > **Note**: The app mentioned in the table must be the one you used to link devices on the Tuya IoT Platform.
+
+Error code reference
+
+|Error Code|Error Message|Solution |
+|:----|:----|:----|
+|1004| sign invalid| Incorrect Access ID or Access Secret. Please refer to [Parameter Configuration](#config).
+|1106|permission deny|<ul><li> App account not linked with cloud project: On the [Tuya IoT Platform](https://iot.tuya.com/cloud/), you have linked devices by using Tuya Smart or Smart Life app in your cloud project. For more information, see [Link devices by app account](https://developer.tuya.com/en/docs/iot/Platform_Configuration_smarthome?id=Kamcgamwoevrx#title-3-Link%20devices%20by%20app%20account).</li><li> Incorrect username or password: Enter the correct account and password of the Tuya Smart or Smart Life app in the **Account** and **Password** fields. Note that the app account depends on which app (Tuya Smart or Smart Life) you used to link devices on the [Tuya IoT Platform](https://iot.tuya.com/cloud/).</li><li>Incorrect availability zone: See [Availibity Zone](#ava) and select the correct availability zone.</li><li>Incorrect countycode: Fill the [code](https://countrycode.org/) of the country you select on logging in to Tuya Smart or Smart Life app.</li></ul>|
+|1100|param is empty| Empty parameter of username or app. Fill the parameters refer to [Parameter Configuration](#config).
+|2017|schema does not exist| Incorrect app selected. Select the app you used to link devcies in the cloud project.| 
+| 2406 | skill id invalid | Make sure that your cloud project on the [Tuya IoT Platform](https://iot.tuya.com/cloud/) should be created after May 25, 2021. Otherwise, you need to create a new project or migrate data to a new project. For more information, see [Operation on the Tuya IoT Platform](https://developer.tuya.com/en/docs/iot/migrate-from-an-older-version?id=Kamee9wtbd00b#title-3-Operation%20on%20the%20Tuya%20IoT%20Platform).|
+| 28841105 |No permissions. This project is not authorized to call this API| Some APIs are not authorized, please  [Subscribe](https://developer.tuya.com/en/docs/iot/applying-for-api-group-permissions?id=Ka6vf012u6q76#title-2-Subscribe%20to%20cloud%20products) then [Authorize](https://developer.tuya.com/en/docs/iot/applying-for-api-group-permissions?id=Ka6vf012u6q76#title-3-Authorize%20projects%20to%20call%20the%20cloud%20product). The following APIs must be subscribed for this tutorial: <ul><li>Authorization</li><li>Smart Home Devices Management</li><li>Smart Home Family Management</li><li>Smart Home Scene Linkage</li><li>Smart Home Data Service</li><li>Device status notification</li></ul>|
+
 ##### 3.2 Custom Development Type
 
 From the Tuya Integration window, select **Custom Development** and click **SUBMIT**.
