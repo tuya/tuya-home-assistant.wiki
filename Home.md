@@ -25,11 +25,8 @@ In this wiki, we will show you the procedure of installing and using Tuya v2, an
     <td><a href="https://github.com/tuya/tuya-home-assistant/wiki/Installation" target="_blank" rel="noopener noreferrer">Install Tuya v2</a></td>
   </tr>
   <tr>
-    <td rowspan="2">Use</td>
+    <td>Use</td>
     <td><a href="https://github.com/tuya/tuya-home-assistant/wiki/How-to-Use-Tuya-v2" target="_blank" rel="noopener noreferrer">How to use Tuya v2</a></td>
-  </tr>
-  <tr>
-    <td><a href="https://github.com/tuya/tuya-home-assistant/wiki/How-to-Migrate-the-Tuya-v2-from-the-Old-Version" target="_blank" rel="noopener noreferrer">How to Migrate the Tuya v2 from the old version</a></td>
   </tr>
   <tr>
     <td rowspan="6">Reference</td>
