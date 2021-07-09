@@ -1,6 +1,5 @@
 Preparation
 * [Create a Cloud Project and subscribe APIs on the Tuya IoT Platform](https://github.com/tuya/tuya-home-assistant/wiki/Tuya-IoT-Platform-Configuration-Guide-Using-Smart-Home-PaaS)
-* [Install Home Assistant](https://github.com/tuya/tuya-home-assistant/wiki/Installation)
 
 Installation
 * [Install Tuya v2](https://github.com/tuya/tuya-home-assistant/wiki/Installation)
