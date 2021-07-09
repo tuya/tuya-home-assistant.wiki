@@ -135,7 +135,7 @@ When you start Home Assistant for the first time, the system will create `~/.hom
 Visit <http://192.168.1.140:8123> in a browser by using a device in the same LAN. If the Home Assistant homepage appears, it indicates that installation is successful.
 > **Note**: The IP address here is only for demonstration. Use your Raspberry Pi's IP address.
 
-<img src="https://airtake-public-data-1254153901.cos.ap-shanghai.myqcloud.com/goat/20210421/32d1b8de76f547b18b3bc5d9bafb2f8b.png" width="60%">
+<img src="https://airtake-public-data-1254153901.cos.ap-shanghai.myqcloud.com/goat/20210421/32d1b8de76f547b18b3bc5d9bafb2f8b.png" width="40%">
 
 ### Install Samba
 We use Samba to share `.homeassistant` directory in the LAN. You can modify the `.homeassistant` file directly on your computer, which will help the development of drivers.
@@ -191,7 +191,7 @@ Once Samba is installed, the development environment is set up.
 
 5. Click **Connect** to access the Home Assistant folder shared with Raspberry Pi.
 
-![Browse folder](https://airtake-public-data-1254153901.cos.ap-shanghai.myqcloud.com/content-platform/hestia/16191665814cf607ed248.jpg)
+    ![Browse folder](https://airtake-public-data-1254153901.cos.ap-shanghai.myqcloud.com/content-platform/hestia/16191665814cf607ed248.jpg)
 
 ## Summary
 You can access the Home Assistant folder through Samba and proceed with the development of drivers. For more information, see [Develop Tuya-Compatible Home Assistant Drivers](https://developer.tuya.com/en/demo/devhomeassistantplugin?count=0.7387204857679788).
