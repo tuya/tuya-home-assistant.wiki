@@ -14,11 +14,8 @@ In this wiki, we will show you the procedure of installing and using Tuya v2, an
 </thead>
 <tbody>
   <tr>
-    <td rowspan="2">Preparation</td>
+    <td>Preparation</td>
     <td><a href="https://developer.tuya.com/en/docs/iot/Platform_Configuration_smarthome?id=Kamcgamwoevrx" target="_blank" rel="noopener noreferrer">Create a Cloud Project and subscribe APIs on the Tuya IoT Platform</a></td>
-  </tr>
-  <tr>
-    <td><a href="https://github.com/tuya/tuya-home-assistant/wiki/Installation" target="_blank" rel="noopener noreferrer">Install Home Assistant</a></td>
   </tr>
   <tr>
     <td>Installation</td>
