@@ -32,7 +32,9 @@ This topic describes how to use the new version of the Tuya Home Assistant integ
 8. Click **SUBMIT**.
 
     On the **Overview** page, you can find and control the devices and virtual devices of your cloud project on the [Tuya IoT Platform](https://iot.tuya.com/). 
+
    <img src="https://airtake-public-data-1254153901.cos.ap-shanghai.myqcloud.com/content-platform/hestia/16220243200165bd87d07.png" width="90%" alt="Overview">
+
 ## FAQ
 
 **Q1. My devices have been paired with the Tuya Smart or Smart Life app in the old integration. Can they be seamlessly migrated to the new integration?**
