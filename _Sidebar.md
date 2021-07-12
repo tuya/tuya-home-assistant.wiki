@@ -10,7 +10,7 @@ Reference
 * [Tuya v2 Release Notes](https://github.com/tuya/tuya-home-assistant/wiki/Tuya-v2-Release-Notes)
 * [How does the Tuya v2 work](https://github.com/tuya/tuya-home-assistant/wiki/How-the-Integration-works)
 * [How to Develop a New Driver](https://github.com/tuya/tuya-home-assistant/wiki/How-to-Develop-a-New-Driver)
-* [How to Get the Log](https://github.com/tuya/tuya-home-assistant/wiki/How-to-Develop-a-New-Driver)
+* [How to Get the Log](https://github.com/tuya/tuya-home-assistant/wiki/How-to-Get-the-Log)
 * [Supported Device Categories](https://github.com/tuya/tuya-home-assistant/wiki/Supported-Device-Category)
 * [Set up Home Assistant on a Raspberry Pi](https://github.com/tuya/tuya-home-assistant/wiki/Set-up-Home-Assistant-on-a-Raspberry-Pi)
 * [Error Code and Troubleshooting](https://github.com/tuya/tuya-home-assistant/wiki/Error-code-and-Troubleshooting)
