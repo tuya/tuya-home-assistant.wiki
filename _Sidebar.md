@@ -4,7 +4,7 @@ Preparation
 
 Installation
 
-[Install Tuya v2](https://github.com/tuya/tuya-home-assistant/wiki/Installation)
+[Install Tuya v2](https://github.com/tuya/tuya-home-assistant/wiki/Install-Tuya-v2)
 
 Reference
 * [Tuya v2 Release Notes](https://github.com/tuya/tuya-home-assistant/wiki/Tuya-v2-Release-Notes)
