@@ -10,7 +10,7 @@ Registrate [Tuya Smart or Smart Life app](https://developer.tuya.com/en/docs/iot
 2. In the left navigation bar, click **Cloud** > **Projects**.
 3. On the page that appears, click **Create**.
 4. In the **Create Project** dialog box, configure **Project Name**, **Description**, **Industry**, and **Availability Zone**. In the **Development Method** field, select **Smart Home PaaS** from the dropdown list.
-	> **Note:** Open Tuya Smart or Smart Life app, tap **Me** > **Settings** > **Account and Security** and find **Region**. Select the region corresponding location as **Availability Zone** accordingly. More information see **Region & Available Zone Correspondence** at the end of this topic.
+	> **Note:** Select All Available Zone.
 	
 	<img src="https://airtake-public-data-1254153901.cos.ap-shanghai.myqcloud.com/content-platform/hestia/1622030427d285b460b84.png" height="300pt"/>
 
@@ -23,6 +23,7 @@ Registrate [Tuya Smart or Smart Life app](https://developer.tuya.com/en/docs/iot
 ## Get authorization key
 
 Click the created project to enter the **Project Overview** page and get the **Authorization Key** used to make API calls. 
+
 
 <img src="https://airtake-public-data-1254153901.cos.ap-shanghai.myqcloud.com/content-platform/hestia/162208268849af51b8af3.png" height="300pt"/>
 
@@ -38,43 +39,3 @@ Link devices by your app account and copy the **Device ID** in the **Device List
 4. Click **Confirm** on your **Tuya Smart** or **Smart Life** app. 
 5. Navigate to the **Device List** tab. You can find the devices that have been added through your **Tuya Smart** or **Smart Life** account.
 	![image.png](https://airtake-public-data-1254153901.cos.ap-shanghai.myqcloud.com/goat/20210407/cf3e32f2f42548188e406e45b852ef6a.png)
-
-## Region & Available Zone Correspondence
-If you use a Tuya Smart or Smart Life app account to link with the Tuya IoT cloud project, you need to select the **Available Zone** according to the **Region** you chose for Tuya Smart or Smart Life account registration.
-
-- Region:  The location you chose when registering a Tuya Smart or Smart Life account.  On Tuya Smart or Smart Life app, tap **Me** > **Settings** > **Account and Security**>**Region**.
-
-    <img src="https://airtake-public-data-1254153901.cos.ap-shanghai.myqcloud.com/content-platform/hestia/1624851876c6a796f629d.png"  height="500pt"/>
-
-
-- Available Zone: The server your cloud project connected to. You must select the corresponding server in terms of the region of the Tuya Smart or Smart Life app, otherwise, you will fail to link your app account into the Tuya IoT Platform.
-    ![c74fc237-d052-48b8-a6d1-1578f1633ead.png](https://airtake-public-data-1254153901.cos.ap-shanghai.myqcloud.com/content-platform/hestia/16248519072dda58326b7.png)
-
-The correspondence of available zone( cloud project ) and  region (App) as below:
-
-| Region| Availability Zone |
-|:----|:----|
-| Australia           | Europe  |
-| Egypt               | Europe  |
-| France              | Europe  |
-| Germany             | Europe  |
-| Italy               | Europe  |
-| Kenya               | Europe  |
-| Russia              | Europe  |
-| Saudi Arabia | Europe  |
-| South Africa        | Europe  |
-| Spain               | Europe  |
-| Turkey              | Europe  |
-| United Kingdom      | Europe  |
-| Argentina           | America |
-| Brazil              | America |
-| Canada              | America |
-| Columbia            | America |
-| Indonesia           | America |
-| Japan               | America |
-| Korea               | America |
-| Mexico              | America |
-| New Zealand         | America |
-| Thailand            | America |
-| Vietnam             | America |
-| China               | China   |
