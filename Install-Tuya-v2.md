@@ -51,7 +51,7 @@ In **Configuration** > **Integrations** > **ADD INTEGRATION** > **Tuya Integrati
 
 ### 3. Enter your Tuya credential
 
-##### 3.1 Smart Home PaaS Development Type
+##### 3.1 Smart Home PaaS Development Type [Prefer]
 
 In the Tuya Integration window, select **Smart Home PaaS** and click **SUBMIT**.
 
@@ -77,16 +77,3 @@ See the table in 3.1 and enter your Tuya credential.
 >**Note**: You can find **Availability Zone** in the cloud project on the [Tuya IoT Platform](https://iot.tuya.com).
 
 <img src="https://airtake-public-data-1254153901.cos.ap-shanghai.myqcloud.com/content-platform/hestia/1625639860dabb16b6264.png"  width="30%"/> 
-
-## Start Home Assistant
-
-Go to the home assistant installation folder `~/hass` and use the following command to activate it and run the hass service:
-
-```
-➜  hass source bin/activate
-(hass) ➜  hass hass
-```
-
-<img src="https://images.tuyacn.com/app/hass/command_line.png" width="70%"/>
-
-For more information, please refer to the [Home Assistant Core](https://www.home-assistant.io/installation/) tutorial for the startup process and run **hass**.
