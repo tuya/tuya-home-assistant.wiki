@@ -51,8 +51,6 @@ In **Configuration** > **Integrations** > **ADD INTEGRATION** > **Tuya Integrati
 
 ### 3. Enter your Tuya credential
 
-##### 3.1 Smart Home PaaS Development Type [Prefer]
-
 In the Tuya Integration window, select **Smart Home PaaS** and click **SUBMIT**.
 
 <img src="https://airtake-public-data-1254153901.cos.ap-shanghai.myqcloud.com/content-platform/hestia/16256397792068fafbcc9.png" width="30%"/>
@@ -67,13 +65,3 @@ See the following table and enter your Tuya credential.
 | Account | Tuya Smart or Smart Life app account. |
 | Password | The password of your app account. |
 > **Note**: The app mentioned in the table must be the one you used to link devices on the Tuya IoT Platform.
-
-
-##### 3.2 Custom Development Type
-
-From the Tuya Integration window, select **Custom Development** and click **SUBMIT**.
-
-See the table in 3.1 and enter your Tuya credential. 
->**Note**: You can find **Availability Zone** in the cloud project on the [Tuya IoT Platform](https://iot.tuya.com).
-
-<img src="https://airtake-public-data-1254153901.cos.ap-shanghai.myqcloud.com/content-platform/hestia/1625639860dabb16b6264.png"  width="30%"/> 
