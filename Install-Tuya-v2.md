@@ -1,3 +1,5 @@
+[![En](https://img.shields.io/badge/Docs-English-orange)](https://github.com/tuya/tuya-home-assistant/wiki/Install-Tuya-v2)[![Zh](https://img.shields.io/badge/Docs-中文-orange)](https://github.com/tuya/tuya-home-assistant/wiki/%E5%AE%89%E8%A3%85-Tuya-v2)
+
 ### 1. Home Assistant Installation
 
 Please refer to the [Home Assistant Official Installation](https://www.home-assistant.io/installation/) documentation to install **Home Assistant Core**.
