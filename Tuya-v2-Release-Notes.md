@@ -1,3 +1,5 @@
+[![En](https://img.shields.io/badge/Docs-English-orange)](https://github.com/tuya/tuya-home-assistant/wiki/Tuya-v2-Release-Notes)[![Zh](https://img.shields.io/badge/Docs-中文-orange)](hhttps://github.com/tuya/tuya-home-assistant/wiki/Tuya-v2-%E7%89%88%E6%9C%AC%E8%AF%B4%E6%98%8E%E4%B9%A6)
+
 ## V1.3.1
 
 ### Release Date
