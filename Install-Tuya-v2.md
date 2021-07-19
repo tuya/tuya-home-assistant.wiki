@@ -41,7 +41,7 @@ You can restart the Home Assistant server in **Configuration** > **Server Contro
 
 #### 2.4 Set up the Tuya Integration
 
-In **Configuration** > **Integrations** > **ADD INTEGRATION** > **Tuya Integration**, search for the keyword **tuya** and select **Tuya v2**.
+In **Configuration** > **Integrations** > **ADD INTEGRATION**, search for the keyword **tuya** and select **Tuya v2**.
 
 <img src="https://airtake-public-data-1254153901.cos.ap-shanghai.myqcloud.com/content-platform/hestia/162320853943fdfc9239d.png" width="50%" />
 
