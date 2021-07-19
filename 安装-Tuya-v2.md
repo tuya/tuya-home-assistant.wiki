@@ -1,3 +1,5 @@
+[![En](https://img.shields.io/badge/Docs-English-orange)](https://github.com/tuya/tuya-home-assistant/wiki/Install-Tuya-v2)[![Zh](https://img.shields.io/badge/Docs-中文-orange)](https://github.com/tuya/tuya-home-assistant/wiki/%E5%AE%89%E8%A3%85-Tuya-v2)
+
 ### 1. 安装 Home Assistant
 请参考 [Home Assistant 官方安装指导](https://www.home-assistant.io/installation/) 来安装 **Home Assistant Core**.
 
