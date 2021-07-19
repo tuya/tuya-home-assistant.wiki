@@ -26,16 +26,12 @@ There are two methods to install the integration:
 
 2. See [Initial Configuration Guide](https://hacs.xyz/docs/configuration/basic) and complete initial configuration.
 
-3. Open Home Assistant. Click **HACS** > **Integrations** > **EXPLORE & ADD REPOSITORIES**.
-    <img src="https://airtake-public-data-1254153901.cos.ap-shanghai.myqcloud.com/content-platform/hestia/1625642181049b609219f.png" width="80%" />
-
-4. Search for Tuya v2.
-
-    <img src="https://airtake-public-data-1254153901.cos.ap-shanghai.myqcloud.com/content-platform/hestia/1625642559dd6a5123d2b.png" width="70%" />
-
-5. Click **Tuya v2**, and select **INSTALL THIS REPOSITORY IN HACS**.
-
-    <img src="https://airtake-public-data-1254153901.cos.ap-shanghai.myqcloud.com/content-platform/hestia/1625642667912b6d2b10c.png" width="70%" />
+3. Open Home Assistant. Click **HACS** > **Integrations** > **⋮** > **Custom repositories**.
+    <img src="https://airtake-public-data-1254153901.cos.ap-shanghai.myqcloud.com/content-platform/hestia/16221073906e836eba5eb.png" width="90%" />
+4. Enter `https://github.com/tuya/tuya-home-assistant` in the address bar at the bottom left of the window. Select **Integration** from the **Category** list and click **ADD**.
+    <img src="https://airtake-public-data-1254153901.cos.ap-shanghai.myqcloud.com/content-platform/hestia/162384530830e42682b3c.png" width="70%" />
+5. In the dialog box that appears, click **INSTALL**.
+    <img src="https://airtake-public-data-1254153901.cos.ap-shanghai.myqcloud.com/content-platform/hestia/16238453803774d728b74.png" width="70%" />
 
 #### 2.3 Restart Home Assistant
 
