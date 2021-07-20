@@ -1,6 +1,8 @@
-# How to develop a new driver.
+[![En](https://img.shields.io/badge/Docs-English-orange)](https://github.com/tuya/tuya-home-assistant/wiki/How-to-Develop-a-New-Driver)[![Zh](https://img.shields.io/badge/Docs-中文-orange)](https://github.com/tuya/tuya-home-assistant/wiki/%E5%A6%82%E4%BD%95%E5%BC%80%E5%8F%91%E4%B8%80%E4%B8%AA%E6%96%B0%E9%A9%B1%E5%8A%A8)
+
 For example, I want my socket called "Living Room Socket" to work in Tuya v2.
-## I. Getting information about the device.
+
+## I. Getting information about the device
 First, get the logs according to [How to get logs](https://github.com/tuya/tuya-home-assistant/wiki/How-to-get-the-log) and look up "living room socket" in the logs to get information about the device, such as
 ```json
 {
@@ -49,7 +51,7 @@ First, get the logs according to [How to get logs](https://github.com/tuya/tuya-
       "uuid": "65015854bcddc21a9073"
     }
 ```
-## II. Finding category support.
+## II. Finding category support
 ### 2.1 Tuya device category Instruction Set.
 Get `"category": "cz"` from the log, I learn that my socket is in the category defined by Tuya as cz.
 Go to the [Tuya developer website](https://developer.tuya.com/en/docs/iot/standarddescription?id=K9i5ql6waswzq&_source=523ce082061eb112a40973f8bbc6908b) to find the Instruction set corresponding to the cz category.
