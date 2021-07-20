@@ -1,5 +1,6 @@
-
+[![En](https://img.shields.io/badge/Docs-English-orange)](https://github.com/tuya/tuya-home-assistant/wiki/Supported-Device-Category/_edit)[![Zh](https://img.shields.io/badge/Docs-中文-orange)](https://github.com/tuya/tuya-home-assistant/wiki/%E6%94%AF%E6%8C%81%E5%93%81%E7%B1%BB)
 <table class="tableizer-table">
+
 <thead><tr class="tableizer-firstrow"><th>First Class Category</th><th>category code</th><th>category[en]</th><th>Support Version</th></tr></thead><tbody>
  <tr><td>Large Home Appliances</td><td>kt</td><td>Air conditioner</td><td>1.1</td></tr>
  <tr><td>&nbsp;</td><td>qn</td><td>Heater</td><td>1.1</td></tr>
