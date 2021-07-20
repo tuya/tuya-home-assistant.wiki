@@ -1,3 +1,5 @@
+[![En](https://img.shields.io/badge/Docs-English-orange)](https://github.com/tuya/tuya-home-assistant/wiki/Tuya-IoT-Platform-Configuration-Guide-Using-Smart-Home-PaaS)[![Zh](https://img.shields.io/badge/Docs-中文-orange)](https://github.com/tuya/tuya-home-assistant/wiki/%E6%B6%82%E9%B8%A6-IoT-%E5%B9%B3%E5%8F%B0%E9%85%8D%E7%BD%AE%E6%8C%87%E5%8D%97%EF%BC%88%E5%85%A8%E5%B1%8B%E6%99%BA%E8%83%BD-PaaS-%E5%BC%80%E5%8F%91%E6%96%B9%E5%BC%8F%EF%BC%89)
+
 本文介绍如何在涂鸦 IoT 平台上创建项目，并通过涂鸦智能或智能生活账号连接设备。
 
 ## 前提条件
@@ -38,6 +40,7 @@
 4. 在您​​的**涂鸦智能**或**智能生活** App 上点击**确认**。
 5. 导航至**设备列表**页签。您可以查看通过您的**涂鸦智能**或**智能生活**账号关联的设备。
 
+<!--
 ## 账号所在地和可用区域对应关系
 
 如果您通过涂鸦智能或智能生活 App 连接涂鸦云开发项目， 那么您需要根据您在注册涂鸦智能或智能生活 App时选择的**账号所在地**，选择对应的云开发项目的**可用区域**。
@@ -77,3 +80,5 @@
 |西班牙|欧洲区|
 |英国|欧洲区|
 |意大利|欧洲区|
+
+-->
