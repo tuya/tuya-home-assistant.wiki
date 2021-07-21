@@ -3,8 +3,8 @@
 
 <thead><tr class="tableizer-firstrow"><th>First Class Category</th><th>category code</th><th>category[en]</th><th>Support Version</th></tr></thead><tbody>
  <tr><td>Large Home Appliances</td><td>kt</td><td>Air conditioner</td><td>1.1</td></tr>
- <tr><td>&nbsp;</td><td>qn</td><td>Heater</td><td>1.1</td></tr>
  <tr><td>Small Home Appliances</td><td>cwysj</td><td>Pet Water Feeder </td><td>1.3</td></tr>
+ <tr><td>&nbsp;</td><td>qn</td><td>Heater</td><td>1.1</td></tr>
  <tr><td>&nbsp;</td><td>sd</td><td>Robot Vaccum</td><td>1.3</td></tr>
  <tr><td>&nbsp;</td><td>jsq</td><td>Humidifier</td><td>1.2</td></tr>
  <tr><td>&nbsp;</td><td>fs</td><td>Fan</td><td>1.1</td></tr>
