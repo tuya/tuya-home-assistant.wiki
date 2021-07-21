@@ -1,4 +1,4 @@
-[![En](https://img.shields.io/badge/Docs-English-orange)](https://github.com/tuya/tuya-home-assistant/wiki/Error-code-and-Troubleshooting)[![Zh](https://img.shields.io/badge/Docs-中文-orange)](https://github.com/tuya/tuya-home-assistant/wiki/%E9%94%99%E8%AF%AF%E7%A0%81%E5%92%8C%E6%95%85%E9%9A%9C%E6%8E%92%E6%9F%A5#config)
+[![En](https://img.shields.io/badge/Docs-English-orange)](https://github.com/tuya/tuya-home-assistant/wiki/Error-code-and-Troubleshooting) [![Zh](https://img.shields.io/badge/Docs-中文-orange)](https://github.com/tuya/tuya-home-assistant/wiki/%E9%94%99%E8%AF%AF%E7%A0%81%E5%92%8C%E6%95%85%E9%9A%9C%E6%8E%92%E6%9F%A5#config)
 
 |Error Code|Error Message|Troubleshooting|
 |:----|:----|:----|
