@@ -9,6 +9,7 @@
  <tr><td>&nbsp;</td><td>jsq</td><td>Humidifier</td><td>1.2</td></tr>
  <tr><td>&nbsp;</td><td>fs</td><td>Fan</td><td>1.1</td></tr>
  <tr><td>&nbsp;</td><td>cl</td><td>Curtain</td><td>1.1</td></tr>
+ <tr><td>&nbsp;</td><td>kj</td><td>Air Purifer</td><td>1.3.2</td></tr>
  <tr><td>Electrician Category</td><td>kg</td><td>Switch</td><td>1.0</td></tr>
  <tr><td>&nbsp;</td><td>cz</td><td>Socket</td><td>1.0</td></tr>
  <tr><td>&nbsp;</td><td>pc</td><td>Power Strip</td><td>1.1</td></tr>
@@ -25,6 +26,7 @@
  <tr><td>&nbsp;</td><td>hps</td><td>Human Presence Sensor</td><td>1.2</td></tr>
  <tr><td>&nbsp;</td><td>sos</td><td>Emergency Button</td><td>1.2</td></tr>
  <tr><td>&nbsp;</td><td>ldcg</td><td>Luminance Sensor</td><td>1.3.1</td></tr>
+ <tr><td>&nbsp;</td><td>ms</td><td>Lock</td><td>1.3.2</td></tr>
  <tr><td>Lighting</td><td>dj</td><td>Light</td><td>1.0</td></tr>
  <tr><td>&nbsp;</td><td>dd</td><td>Light Strip</td><td>1.1</td></tr>
  <tr><td>&nbsp;</td><td>fwl</td><td>Ambient light</td><td>1.1</td></tr>
