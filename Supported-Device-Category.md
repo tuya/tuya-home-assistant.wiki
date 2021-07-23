@@ -31,4 +31,6 @@
  <tr><td>&nbsp;</td><td>dd</td><td>Light Strip</td><td>1.1</td></tr>
  <tr><td>&nbsp;</td><td>fwl</td><td>Ambient light</td><td>1.1</td></tr>
  <tr><td>&nbsp;</td><td>dc</td><td>Light string</td><td>1.1</td></tr>
+ <tr><td>&nbsp;</td><td>xdd</td><td>Ceiling Light</td><td>1.4.0</td></tr>
+ <tr><td>Kitchen Appliances</td><td>bh</td><td>Smart Kettle</td><td>1.2</td></tr>
 </tbody></table>
