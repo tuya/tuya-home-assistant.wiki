@@ -57,7 +57,7 @@ See the following table and enter your Tuya credential.
 
 | Field | Description |
 | ------- | -------- |
-| Access ID and Access Secret| Go to your cloud project on [Tuya IoT Platform](https://iot.tuya.com/cloud/?_source=3a6f90da0e85f686f89c4f85c883e8f0). Find the **Access ID** and **Access Secret** on the **Project Overview** tab.|
+| Access ID and Access Secret| Go to your cloud project on [Tuya IoT Platform](https://iot.tuya.com/?_source=a4c65f56395e05cf64cc8d4abb7396b6). Find the **Access ID** and **Access Secret** on the **Project Overview** tab.|
 | Mobile App | Must select the one you used to link devices on the Tuya IoT Platform. |
 | Country Code | The country you select on logging in to Tuya Smart or Smart Life app.  |
 | Account | Tuya Smart or Smart Life app account. |
