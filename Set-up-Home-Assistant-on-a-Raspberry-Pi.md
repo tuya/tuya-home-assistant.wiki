@@ -196,4 +196,4 @@ Once Samba is installed, the development environment is set up.
     ![Browse folder](https://airtake-public-data-1254153901.cos.ap-shanghai.myqcloud.com/content-platform/hestia/16191665814cf607ed248.jpg)
 
 ## Summary
-You can access the Home Assistant folder through Samba and proceed with the development of drivers. For more information, see [Develop Tuya-Compatible Home Assistant Drivers](https://developer.tuya.com/en/demo/devhomeassistantplugin?count=0.7387204857679788).
+You can access the Home Assistant folder through Samba and proceed with the development of drivers. For more information, see [Develop Tuya-Compatible Home Assistant Drivers](https://developer.tuya.com/en/demo/devhomeassistantplugin?count=0.7387204857679788&_source=dc22d62a9924627fd8db9b750d54d93e).
