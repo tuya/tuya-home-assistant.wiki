@@ -4,11 +4,11 @@ This topic describes creating a  project on the Tuya IoT platform and connecting
 
 ## Prerequisites
 
-Registrate [Tuya Smart or Smart Life app](https://developer.tuya.com/en/docs/iot/tuya-smart-app-smart-life-app-advantages?id=K989rqa49rluq#title-1-Download).
+Registrate [Tuya Smart or Smart Life app](https://developer.tuya.com/en/docs/iot/tuya-smart-app-smart-life-app-advantages?id=K989rqa49rluq&_source=fa490bbdc25052bdf601160a53e5629c#title-1-Download).
 
 ## Create a project
 
-1. Log in to the [Tuya IoT Platform](https://iot.tuya.com/).
+1. Log in to the [Tuya IoT Platform](https://iot.tuya.com/?_source=a4c65f56395e05cf64cc8d4abb7396b6).
 2. In the left navigation bar, click **Cloud** > **Projects**.
 3. On the page that appears, click **Create**.
 4. In the **Create Project** dialog box, configure **Project Name**, **Description**, **Industry**, and **Availability Zone**. In the **Development Method** field, select **Smart Home PaaS** from the dropdown list.
