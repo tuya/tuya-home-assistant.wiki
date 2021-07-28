@@ -18,7 +18,7 @@
  <tr><td>&nbsp;</td><td>dlq</td><td>Circuit Breaker</td><td>1.3.1</td></tr>
  <tr><td>Security & Sensors</td><td>wsdcg</td><td>Temperature and Humidity Sensor</td><td>1.2</td></tr>
  <tr><td>&nbsp;</td><td>mcs</td><td>Door Window Sensor</td><td>1.2</td></tr>
- <tr><td>&nbsp;</td><td>ywbj</td><td>Somke Detector</td><td>1.2</td></tr>
+ <tr><td>&nbsp;</td><td>ywbj</td><td>Smoke Detector</td><td>1.2</td></tr>
  <tr><td>&nbsp;</td><td>rqbj</td><td>Gas Detector</td><td>1.2</td></tr>
  <tr><td>&nbsp;</td><td>pir</td><td>PIR Detector</td><td>1.2</td></tr>
  <tr><td>&nbsp;</td><td>sj</td><td>Water Detector</td><td>1.2</td></tr>
