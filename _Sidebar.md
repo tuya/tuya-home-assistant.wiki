@@ -1,4 +1,22 @@
-* [Tuya v2 Release Notes](https://github.com/tuya/tuya-home-assistant/wiki/Tuya-v2-Release-Notes?_source=b093e9407ccc06024ef89cc23b6c5292)
+[涂鸦 v2 版本说明书](https://github.com/tuya/tuya-home-assistant/wiki/Tuya-v2-%E7%89%88%E6%9C%AC%E8%AF%B4%E6%98%8E%E4%B9%A6)
+
+安装
+* [涂鸦 IoT 平台配置指南（全屋智能 PaaS 开发方式）](https://github.com/tuya/tuya-home-assistant/wiki/%E6%B6%82%E9%B8%A6-IoT-%E5%B9%B3%E5%8F%B0%E9%85%8D%E7%BD%AE%E6%8C%87%E5%8D%97%EF%BC%88%E5%85%A8%E5%B1%8B%E6%99%BA%E8%83%BD-PaaS-%E5%BC%80%E5%8F%91%E6%96%B9%E5%BC%8F%EF%BC%89)
+* [安装涂鸦 v2](https://github.com/tuya/tuya-home-assistant/wiki/%E5%AE%89%E8%A3%85-Tuya-v2)
+
+贡献
+* [如何开发新驱动](https://github.com/tuya/tuya-home-assistant/wiki/%E5%A6%82%E4%BD%95%E5%BC%80%E5%8F%91%E4%B8%80%E4%B8%AA%E6%96%B0%E9%A9%B1%E5%8A%A8)
+* [如何获取日志](https://github.com/tuya/tuya-home-assistant/wiki/%E5%A6%82%E4%BD%95%E8%8E%B7%E5%8F%96%E6%97%A5%E5%BF%97)
+* [支持品类](https://github.com/tuya/tuya-home-assistant/wiki/%E6%94%AF%E6%8C%81%E5%93%81%E7%B1%BB)
+
+文档
+* [涂鸦插件工作原理](https://github.com/tuya/tuya-home-assistant/wiki/%E6%B6%82%E9%B8%A6%E6%8F%92%E4%BB%B6%E5%B7%A5%E4%BD%9C%E5%8E%9F%E7%90%86)
+* [基于树莓派搭建 Home Assistant 开发环境](https://github.com/tuya/tuya-home-assistant/wiki/%E5%9F%BA%E4%BA%8E%E6%A0%91%E8%8E%93%E6%B4%BE%E6%90%AD%E5%BB%BA-Home-Assistant-%E5%BC%80%E5%8F%91%E7%8E%AF%E5%A2%83)
+* [错误码和故障排查](https://github.com/tuya/tuya-home-assistant/wiki/%E9%94%99%E8%AF%AF%E7%A0%81%E5%92%8C%E6%95%85%E9%9A%9C%E6%8E%92%E6%9F%A5#config9)
+* [常见问题解答](https://github.com/tuya/tuya-home-assistant/wiki/%E5%B8%B8%E8%A7%81%E9%97%AE%E9%A2%98%E8%A7%A3%E7%AD%94)
+
+***
+[Tuya v2 Release Notes](https://github.com/tuya/tuya-home-assistant/wiki/Tuya-v2-Release-Notes?_source=b093e9407ccc06024ef89cc23b6c5292)
 
 Installation
 * [Create a Cloud Project and subscribe APIs on the Tuya IoT Platform](https://github.com/tuya/tuya-home-assistant/wiki/Tuya-IoT-Platform-Configuration-Guide-Using-Smart-Home-PaaS?_source=27c468b2abbb019eb4983fc8cea49b90)
