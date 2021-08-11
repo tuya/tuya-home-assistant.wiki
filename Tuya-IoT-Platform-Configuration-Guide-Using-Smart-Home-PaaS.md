@@ -20,8 +20,11 @@ You have registered an account on the [**Tuya Smart** or **Smart Life**](https:/
 
 5. Click **Create** to complete project creation.
 6. On the **Authorize API Products** page, subscribe to the API product **Device status notification**.
+
    <img src="https://airtake-public-data-1254153901.cos.ap-shanghai.myqcloud.com/content-platform/hestia/1622125804d11f95a118f.png" height="500pt"/>
+
    > **Note**: **Smart home** API products have been selected by default.
+
 7. Click **Authorize**.
 
 ## Get authorization key
@@ -43,6 +46,7 @@ Link the device by your app account and copy the **Device ID** on the **Device L
 4. Click **Confirm login** on the **Tuya Smart** app or **Smart Life** app.
 5. Click the **All Devices** tab. You can see the devices linked with your **Tuya Smart** app or **Smart Life** app account.
 
+<!--
 ## Correspondence of regions and availability zones
 
 If you access the Tuya IoT Cloud by using the **Tuya Smart** app or **Smart Life** app, you need to select the **availability zone** of the cloud development project. This availability zone is the **Region** that you have selected when you register the account of the **Tuya Smart** app or **Smart Life** app.
@@ -83,3 +87,5 @@ If you access the Tuya IoT Cloud by using the **Tuya Smart** app or **Smart Life
 | Spain | Europe |
 | United Kingdom | Europe |
 | Italy | Europe |
+
+-->
