@@ -10,12 +10,14 @@
  <tr><td>&nbsp;</td><td>fs</td><td>Fan</td><td>1.1</td></tr>
  <tr><td>&nbsp;</td><td>cl</td><td>Curtain</td><td>1.1</td></tr>
  <tr><td>&nbsp;</td><td>kj</td><td>Air Purifer</td><td>1.3.2</td></tr>
+ <tr><td>&nbsp;</td><td>cs</td><td>Dehumidifier</td><td>1.5.0</td></tr>
  <tr><td>Electrician Category</td><td>kg</td><td>Switch</td><td>1.0</td></tr>
  <tr><td>&nbsp;</td><td>cz</td><td>Socket</td><td>1.0</td></tr>
  <tr><td>&nbsp;</td><td>pc</td><td>Power Strip</td><td>1.1</td></tr>
  <tr><td>&nbsp;</td><td>clkg</td><td>Curtain Switch</td><td>1.1</td></tr>
  <tr><td>&nbsp;</td><td>wk</td><td>Thermostat</td><td>1.3</td></tr>
  <tr><td>&nbsp;</td><td>dlq</td><td>Circuit Breaker</td><td>1.3.1</td></tr>
+ <tr><td>&nbsp;</td><td>ckmkzq</td><td>Garage Door Opener</td><td>1.5.0</td></tr>
  <tr><td>Security & Sensors</td><td>wsdcg</td><td>Temperature and Humidity Sensor</td><td>1.2</td></tr>
  <tr><td>&nbsp;</td><td>mcs</td><td>Door Window Sensor</td><td>1.2</td></tr>
  <tr><td>&nbsp;</td><td>ywbj</td><td>Smoke Detector</td><td>1.2</td></tr>
@@ -33,4 +35,6 @@
  <tr><td>&nbsp;</td><td>dc</td><td>Light string</td><td>1.1</td></tr>
  <tr><td>&nbsp;</td><td>xdd</td><td>Ceiling Light</td><td>1.4.0</td></tr>
  <tr><td>Kitchen Appliances</td><td>bh</td><td>Smart Kettle</td><td>1.2</td></tr>
+ <tr><td>&nbsp;</td><td>kfj</td><td>Coffee Maker</td><td>1.5.0</td></tr>
+ <tr><td>Energy</td><td>zndb</td><td>Smart Electricity Meter</td><td>1.5.0</td></tr>
 </tbody></table>
