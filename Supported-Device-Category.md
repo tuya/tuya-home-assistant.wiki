@@ -1,4 +1,4 @@
-[![En](https://img.shields.io/badge/Docs-English-orange)](https://github.com/tuya/tuya-home-assistant/wiki/Supported-Device-Category/_edit) [![Zh](https://img.shields.io/badge/Docs-中文-orange)](https://github.com/tuya/tuya-home-assistant/wiki/%E6%94%AF%E6%8C%81%E5%93%81%E7%B1%BB)
+[![En](https://img.shields.io/badge/Docs-English-orange)](https://github.com/tuya/tuya-home-assistant/wiki/Supported-Device-Category?_source=f5f782752be3c4a9157ec47514d6091b) [![Zh](https://img.shields.io/badge/Docs-中文-orange)](https://github.com/tuya/tuya-home-assistant/wiki/%E6%94%AF%E6%8C%81%E5%93%81%E7%B1%BB)
 <table class="tableizer-table">
 
 <thead><tr class="tableizer-firstrow"><th>First Class Category</th><th>category code</th><th>category[en]</th><th>Support Version</th></tr></thead><tbody>
