@@ -66,7 +66,7 @@ Based on the SwitchEntity selected in Home Assistant, I create a new switch.py f
 Since we need to support cz, write in the switch.py file
 ```python
 TUYA_SUPPORT_TYPE = {
-    "kg", # Switch
+    "cz", # Switch
 }
 ```
 In the TUYA_SUPPORT_HA_TYPE of const.py make sure the Home Assistant domain corresponding to SwitchEntity which is "switch" exists; if it doesn't, then add it in TUYA_SUPPORT_HA_TYPE.
