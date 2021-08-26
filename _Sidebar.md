@@ -23,7 +23,7 @@ Documentation
 * [安装涂鸦 v2](https://github.com/tuya/tuya-home-assistant/wiki/%E5%AE%89%E8%A3%85-Tuya-v2)
 
 贡献
-* [如何开发新驱动](https://github.com/tuya/tuya-home-assistant/wiki/%E5%A6%82%E4%BD%95%E5%BC%80%E5%8F%91%E4%B8%80%E4%B8%AA%E6%96%B0%E9%A9%B1%E5%8A%A8)
+* [如何开发新驱动](https://github.com/tuya/tuya-home-assistant/wiki/%E5%A6%82%E4%BD%95%E5%BC%80%E5%8F%91%E6%96%B0%E9%A9%B1%E5%8A%A8)
 * [如何获取日志](https://github.com/tuya/tuya-home-assistant/wiki/%E5%A6%82%E4%BD%95%E8%8E%B7%E5%8F%96%E6%97%A5%E5%BF%97)
 * [支持品类](https://github.com/tuya/tuya-home-assistant/wiki/%E6%94%AF%E6%8C%81%E5%93%81%E7%B1%BB)
 
