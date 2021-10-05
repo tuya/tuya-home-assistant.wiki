@@ -45,6 +45,7 @@ Link the device by your app account and copy the **Device ID** on the **Device L
 4. Click **Confirm login** on the **Tuya Smart** app or **Smart Life** app.
 5. Click the **All Devices** tab. You can see the devices linked with your **Tuya Smart** app or **Smart Life** app account.
 
+<!--
 ## Correspondence of regions and data centers
 
 If you access the Tuya IoT Cloud by using the **Tuya Smart** app or **Smart Life** app, you need to select the **data center** of the cloud development project. This data center is the **Region** that you have selected when you register the account of the **Tuya Smart** app or **Smart Life** app.
@@ -84,3 +85,5 @@ If you access the Tuya IoT Cloud by using the **Tuya Smart** app or **Smart Life
 | Spain | Central Europe Data Center |
 | United Kingdom | Central Europe Data Center |
 | Italy | Central Europe Data Center |
+
+-->
