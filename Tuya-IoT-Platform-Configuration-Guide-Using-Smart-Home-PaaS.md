@@ -11,12 +11,11 @@ You have registered an account on the [**Tuya Smart** or **Smart Life**](https:/
 1. Log in to the [Tuya IoT Platform](https://iot.tuya.com/cloud/?_source=3a6f90da0e85f686f89c4f85c883e8f0).
 2. In the left-side navigation bar, choose **Cloud**.
 3. On the page that appears, click **Create Cloud Project**.
-4. In the **Create Project** dialog box, set **Project Name**, **Description**, **Industry**, **Development Method**, and **Availability Zone**. From the **Development Method** drop-down list, select **Smart Home**.
+4. In the **Create Project** dialog box, set **Project Name**, **Description**, **Industry**, **Development Method**, and **Data Center**. From the **Development Method** drop-down list, select **Smart Home**.
 
-   > **Note**: Open the **Tuya Smart** or **Smart Life** app. Tap **Me** and the **Setting** icon in the top right corner of the page, and find **Account and Security**. The **Region** field is what to be entered in **Availability Zone**. For more information about the availability zones, see **Correspondence of regions and availability zones**.
+   > **Note**: Open the **Tuya Smart** or **Smart Life** app. Tap **Me** and the **Setting** icon in the top right corner of the page, and find **Account and Security**. The **Region** field is what to be entered in **Data Center**. For more information about the data centers, see **Correspondence of regions and data centers**.
 
-
-   <img src="https://airtake-public-data-1254153901.cos.ap-shanghai.myqcloud.com/content-platform/hestia/1622030427d285b460b84.png" height="350pt"/>
+   <img src="https://images.tuyacn.com/app/hass/create_project.png" height="350pt"/>
 
 5. Click **Create** to complete project creation.
 6. On the **Authorize API Products** page, subscribe to the API product **Device status notification**.
@@ -47,45 +46,45 @@ Link the device by your app account and copy the **Device ID** on the **Device L
 5. Click the **All Devices** tab. You can see the devices linked with your **Tuya Smart** app or **Smart Life** app account.
 
 <!--
-## Correspondence of regions and availability zones
+## Correspondence of regions and data centers
 
-If you access the Tuya IoT Cloud by using the **Tuya Smart** app or **Smart Life** app, you need to select the **availability zone** of the cloud development project. This availability zone is the **Region** that you have selected when you register the account of the **Tuya Smart** app or **Smart Life** app.
+If you access the Tuya IoT Cloud by using the **Tuya Smart** app or **Smart Life** app, you need to select the **data center** of the cloud development project. This data center is the **Region** that you have selected when you register the account of the **Tuya Smart** app or **Smart Life** app.
 
-- Region: the region you have selected when you register the account of the **Tuya Smart** app or **Smart Life** app. Open the **Tuya Smart** app or **Smart Life** app. Tap **Me** and then the **Setting** icon in the top right corner of the page, and find **Account and Security**. The **Region** is what to be entered in **Availability Zone**.
+- Region: the region you have selected when you register the account of the **Tuya Smart** app or **Smart Life** app. Open the **Tuya Smart** app or **Smart Life** app. Tap **Me** and then the **Setting** icon in the top right corner of the page, and find **Account and Security**. The **Region** is what to be entered in **Date Center**.
    <img src="https://airtake-public-data-1254153901.cos.ap-shanghai.myqcloud.com/content-platform/hestia/1624851876c6a796f629d.png"  height="450pt"/>
 
+- Data Center: the cloud server connected to the cloud development project. You must select the cloud server that serves workloads in the specified **region**. This region is specified when you register the account of the **Tuya Smart** app or **Smart Life** app. Otherwise, you will not be able to access the [Tuya IoT Platform](https://iot.tuya.com/).
 
-- Availability zone: the cloud server connected to the cloud development project. You must select the cloud server that serves workloads in the specified **region**. This region is specified when you register the account of the **Tuya Smart** app or **Smart Life** app. Otherwise, you will not be able to access the [Tuya IoT Platform](https://iot.tuya.com/).
+   <img src="https://images.tuyacn.com/app/hass/editProject.png" height="350pt"/>
 
-   <img src="https://airtake-public-data-1254153901.cos.ap-shanghai.myqcloud.com/content-platform/hestia/16248519072dda58326b7.png"  height="350pt"/>
+### Correspondence of regions (of apps) and data center (of cloud development projects)
 
-### Correspondence of regions (of apps) and availability zones (of cloud development projects)
-
-| Region | Availability zone |
+| Region | Data Center |
 |:----|:----|
-| China | China |
-| Japan | America |
-| Korea | America |
-| Thailand | America |
-| Vietnam | America |
-| Indonesia | America |
-| New Zealand | America |
-| Canada | America |
-| Brazil | America |
-| Colombia | America |
-| Argentina | America |
-| Mexico | America |
-| Saudi Arabia | Europe |
-| Turkey | Europe |
-| Kenya | Europe |
-| Egypt | Europe |
-| South Africa | Europe |
-| Russia | Europe |
-| Australia | Europe |
-| Germany | Europe |
-| France | Europe |
-| Spain | Europe |
-| United Kingdom | Europe |
-| Italy | Europe |
+| China | China Data Center|
+| Japan | Western America Data Center |
+| Korea | Western America Data Center |
+| Thailand | Western America Data Center |
+| Vietnam | Western America Data Center |
+| Indonesia | Western America Data Center |
+| New Zealand | Western America Data Center |
+| Canada | Western America Data Center |
+| Brazil | Western America Data Center |
+| Colombia | Western America Data Center |
+| Argentina | Western America Data Center |
+| Mexico | Western America Data Center |
+| Saudi Arabia | Central Europe Data Center |
+| Turkey | Central Europe Data Center |
+| Kenya | Central Europe Data Center |
+| Egypt | Central Europe Data Center |
+| South Africa | Central Europe Data Center |
+| Russia | Central Europe Data Center |
+| Australia | Central Europe Data Center |
+| Germany | Central Europe Data Center |
+| France | Central Europe Data Center |
+| Spain | Central Europe Data Center |
+| United Kingdom | Central Europe Data Center |
+| Italy | Central Europe Data Center |
+
 
 -->
