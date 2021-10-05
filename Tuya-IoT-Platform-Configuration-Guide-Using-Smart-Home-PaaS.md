@@ -20,7 +20,7 @@ You have registered an account on the [**Tuya Smart** or **Smart Life**](https:/
 5. Click **Create** to complete project creation.
 6. On the **Authorize API Products** page, subscribe to the API product **Device status notification**.
 
-   <img src="https://images.tuyacn.com/app/hass/configuration.png" height="500pt"/>
+   <img src="https://images.tuyacn.com/app/hass/configuration.png" width="50%">
 
    > **Note**: **Smart home** API products have been selected by default.
 
