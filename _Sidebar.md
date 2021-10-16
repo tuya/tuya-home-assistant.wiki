@@ -12,6 +12,7 @@ How to Contribute
 Documentation
 * [How does the Tuya v2 work](https://github.com/tuya/tuya-home-assistant/wiki/How-the-Integration-works?_source=cac6d2499e0c6c23d631655625b01dba)
 * [Set up Home Assistant on a Raspberry Pi](https://github.com/tuya/tuya-home-assistant/wiki/Set-up-Home-Assistant-on-a-Raspberry-Pi?_source=e3c96fe0c56e532be695452020951766)
+* [Correspondence table of regions and data centers](https://github.com/tuya/tuya-home-assistant/wiki/Correspondence-table-of-regions-and-data-centers)
 * [Error Code and Troubleshooting](https://github.com/tuya/tuya-home-assistant/wiki/Error-code-and-Troubleshooting?_source=16b7d861430c5a96205b33a22ded1a29)
 * [FAQs](https://github.com/tuya/tuya-home-assistant/wiki/FAQs?_source=f15289ff596256a765560f040614566a)
 
@@ -34,5 +35,6 @@ Documentation
 文档
 * [涂鸦插件工作原理](https://github.com/tuya/tuya-home-assistant/wiki/%E6%B6%82%E9%B8%A6%E6%8F%92%E4%BB%B6%E5%B7%A5%E4%BD%9C%E5%8E%9F%E7%90%86)
 * [基于树莓派搭建 Home Assistant 开发环境](https://github.com/tuya/tuya-home-assistant/wiki/%E5%9F%BA%E4%BA%8E%E6%A0%91%E8%8E%93%E6%B4%BE%E6%90%AD%E5%BB%BA-Home-Assistant-%E5%BC%80%E5%8F%91%E7%8E%AF%E5%A2%83)
+* [地区和数据中心关系对应表](https://github.com/tuya/tuya-home-assistant/wiki/%E5%9C%B0%E5%8C%BA%E5%92%8C%E6%95%B0%E6%8D%AE%E4%B8%AD%E5%BF%83%E5%85%B3%E7%B3%BB%E5%AF%B9%E5%BA%94%E8%A1%A8)
 * [错误码和故障排查](https://github.com/tuya/tuya-home-assistant/wiki/%E9%94%99%E8%AF%AF%E7%A0%81%E5%92%8C%E6%95%85%E9%9A%9C%E6%8E%92%E6%9F%A5#config9)
 * [常见问题解答](https://github.com/tuya/tuya-home-assistant/wiki/%E5%B8%B8%E8%A7%81%E9%97%AE%E9%A2%98%E8%A7%A3%E7%AD%94)
