@@ -1,1 +1,1 @@
-本文通过 Docker、WSL2 和虚拟机方式分别描述如何安装 Home Assistant。
+本文通过 Docker、WSL2 和虚拟机方式分别描述如何在 Windows 10 系统上安装 Home Assistant。
