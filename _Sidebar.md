@@ -21,7 +21,7 @@ Documentation
 安装
 * [涂鸦 IoT 平台配置指南（全屋智能 PaaS 开发方式）](https://github.com/tuya/tuya-home-assistant/wiki/%E6%B6%82%E9%B8%A6-IoT-%E5%B9%B3%E5%8F%B0%E9%85%8D%E7%BD%AE%E6%8C%87%E5%8D%97%EF%BC%88%E5%85%A8%E5%B1%8B%E6%99%BA%E8%83%BD-PaaS-%E5%BC%80%E5%8F%91%E6%96%B9%E5%BC%8F%EF%BC%89)
 * [安装涂鸦 v2](https://github.com/tuya/tuya-home-assistant/wiki/%E5%AE%89%E8%A3%85-Tuya-v2)
-* [安装 Home Assistant](https://github.com/tuya/tuya-home-assistant/wiki/%E5%AE%89%E8%A3%85-Home-Assistant)
+* [在 Windows 系统上安装 Home Assistant](https://github.com/tuya/tuya-home-assistant/wiki/%E5%AE%89%E8%A3%85-Home-Assistant)
     * [Docker 方式](https://github.com/tuya/tuya-home-assistant/wiki/Docker-%E6%96%B9%E5%BC%8F)
     * [Windows 子系统方式（WSL2）](https://github.com/tuya/tuya-home-assistant/wiki/Windows-%E5%AD%90%E7%B3%BB%E7%BB%9F%E6%96%B9%E5%BC%8F%EF%BC%88WSL2%EF%BC%89)
     * [虚拟机方式（VirtualBox)](https://github.com/tuya/tuya-home-assistant/wiki/%E8%99%9A%E6%8B%9F%E6%9C%BA%E6%96%B9%E5%BC%8F)
