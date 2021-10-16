@@ -2,7 +2,7 @@
 
 ## 安装 Home Assistant
 请参考 [Home Assistant 官方安装指导](https://www.home-assistant.io/installation/) 来安装 **Home Assistant Core**。
-如果您使用 Windows 系统，则可以参考 [在 Windows 系统上安装 Home Assistant](https://github.com/tuya/tuya-home-assistant/wiki/%E5%9C%A8-Windows-%E7%B3%BB%E7%BB%9F%E4%B8%8A%E5%AE%89%E8%A3%85-Home-Assistant)进行更本土化的安装。
+如果您使用 Windows 系统，则可以参考 [在 Windows 系统上安装 Home Assistant](https://github.com/tuya/tuya-home-assistant/wiki/%E5%9C%A8-Windows-%E7%B3%BB%E7%BB%9F%E4%B8%8A%E5%AE%89%E8%A3%85-Home-Assistant) 进行更本土化的安装。
 
 您也可以参考涂鸦智能 Demo 中心的 [基于树莓派搭建 Home Assistant 开发环境](https://developer.tuya.com/en/demo/setuphomeassistantdevenv/?_source=b1441bb02314be3e594a0448891aac58) 在树莓派上进行安装。
 
