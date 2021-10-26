@@ -14,6 +14,7 @@ Documentation
 * [Set up Home Assistant on a Raspberry Pi](https://github.com/tuya/tuya-home-assistant/wiki/Set-up-Home-Assistant-on-a-Raspberry-Pi?_source=e3c96fe0c56e532be695452020951766)
 * [Correspondence table of regions and data centers](https://github.com/tuya/tuya-home-assistant/wiki/Correspondence-table-of-regions-and-data-centers)
 * [Error Code and Troubleshooting](https://github.com/tuya/tuya-home-assistant/wiki/Error-code-and-Troubleshooting?_source=16b7d861430c5a96205b33a22ded1a29)
+* [Countries Regions and Tuya Data Center](https://github.com/tuya/tuya-home-assistant/wiki/Countries-Regions-and-Tuya-Data-Center)
 * [FAQs](https://github.com/tuya/tuya-home-assistant/wiki/FAQs?_source=f15289ff596256a765560f040614566a)
 
 ***
