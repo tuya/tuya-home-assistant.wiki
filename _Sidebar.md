@@ -1,7 +1,7 @@
 [Tuya v2 Release Notes](https://github.com/tuya/tuya-home-assistant/wiki/Tuya-v2-Release-Notes?_source=b093e9407ccc06024ef89cc23b6c5292)
 
 Installation
-* [Create a Cloud Project and subscribe APIs on the Tuya IoT Platform](https://github.com/tuya/tuya-home-assistant/wiki/Tuya-IoT-Platform-Configuration-Guide-Using-Smart-Home-PaaS?_source=27c468b2abbb019eb4983fc8cea49b90)
+* [Tuya IoT Platform Configuration Guide](https://github.com/tuya/tuya-home-assistant/wiki/Tuya-IoT-Platform-Configuration-Guide?_source=27c468b2abbb019eb4983fc8cea49b90)
 * [Install Tuya Integration](https://github.com/tuya/tuya-home-assistant/wiki/Install-Tuya-Integration?_source=d10de34623e3daca5b02e3c31528a0c4)
 
 How to Contribute
