@@ -1,46 +1,42 @@
-[![En](https://img.shields.io/badge/Docs-English-orange)](https://github.com/tuya/tuya-home-assistant/wiki/FAQs) [![Zh](https://img.shields.io/badge/Docs-中文-orange)](https://github.com/tuya/tuya-home-assistant/wiki/%E5%B8%B8%E8%A7%81%E9%97%AE%E9%A2%98%E8%A7%A3%E7%AD%94)
 
-**Q1. My devices have been paired with the Tuya Smart or Smart Life app in the old integration. Can they be seamlessly migrated to the new integration?**
+<font color=black  size="4"><b>Q1: I got an error saying 'Config flow could not be loaded' when setting up the Tuya integration. How to fix it?</b></font>
 
-Yes. All the pairing information is stored in the Tuya IoT Cloud. For the paired devices, you do not need to go through the pairing process again. However, you need to configure the automations in Home Assistant after migration.
+<img src="https://airtake-public-data-1254153901.cos.ap-shanghai.myqcloud.com/content-platform/hestia/16346315144df2e7c7a74.png" width="45%">
 
+- You might have added Tuya v2 to Home Assistant. Tuya v2 is not compatible with the Tuya integration.
 
-**Q2. I get an error message saying **Invalid authentication**. How to fix this issue?**
+- Go to `custom_components` under the Home Assistant directory and delete the `tuya_v2` folder. Restart Home Assistant and try to install the integration again.
 
-<img src="https://airtake-public-data-1254153901.cos.ap-shanghai.myqcloud.com/content-platform/hestia/1625307700fdcba246516.png" alt="image" style="zoom: 80%;" />
+   <img src="https://airtake-public-data-1254153901.cos.ap-shanghai.myqcloud.com/content-platform/hestia/16238163372b1ef921aab.png" width="40%" alt="Install Tuya Integration">
 
+<font color=black  size="4"><b>Q2: I got an error shown in the following screenshot when I tried to scan a QR code to link my devices to my cloud project. How to fix it?</b></font>
 
-Please check the following things:
+<img src="https://airtake-public-data-1254153901.cos.ap-shanghai.myqcloud.com/content-platform/hestia/1634631751250784f4038.png" width="35%">
 
-* Your cloud project on the [Tuya IoT Platform](https://iot.tuya.com/cloud/?_source=3a6f90da0e85f686f89c4f85c883e8f0) should be created after May 25, 2021. Otherwise, you need to create a new project or migrate data to a new project. For more information, see [Operation on the Tuya IoT Platform](https://developer.tuya.com/en/docs/iot/migrate-from-an-older-version?id=Kamee9wtbd00b&_source=25dc511869fe0d20fcf6b3ec25902277#title-3-Operation%20on%20the%20Tuya%20IoT%20Platform).
-* On the [Tuya IoT Platform](https://iot.tuya.com/cloud/?_source=3a6f90da0e85f686f89c4f85c883e8f0), you have linked devices by using Tuya Smart or Smart Life app in your cloud project.
-* You entered the correct account and password of the Tuya Smart or Smart Life app in the **Account** and **Password** fields. Note that the app account depends on which app (Tuya Smart or Smart Life) you used to link devices on the [Tuya IoT Platform](https://iot.tuya.com/cloud/?_source=3a6f90da0e85f686f89c4f85c883e8f0).
+- This is because the data center you selected for your cloud project cannot serve the region of your app account. You must switch to the correct data center and scan the QR code again.
 
+  1. Here is how to find the region: open the mobile app you use and tap **Me** > **Setting** > **Account and Security** > **Region**.
 
-**Q3. Will I be billed after the 1-year free trial of the API product expires?**
+     <img src="https://airtake-public-data-1254153901.cos.ap-shanghai.myqcloud.com/content-platform/hestia/16346317858db898f9179.png" width="35%">
 
-After expiration, you can renew the subscription for free. The Trial Edition allows you to use all free API products but puts limits on the quota of API calls. For more information about the quota, see the [Pricing](https://developer.tuya.com/en/docs/iot/membership-service?id=K9m8k45jwvg9j&_source=3f0ae56a5ab2f91918cdc7b4fa60f2a0).
+  2. See [Mappings Between OEM App Accounts and Data Centers](https://developer.tuya.com/en/docs/iot/oem-app-data-center-distributed?id=Kafi0ku9l07qb) and find the data center that can serve your region.
 
-**Q4. I got the following error. How to fix it?**
+  3. (Optional) If you do not find the data center you want to use, click the **Overview** tab and then **Edit** to add data centers.
 
-```
-[tuya-openapi] Response: {
-  "code": 2406,
-  "msg": "skill id invalid",
-  "success": false,
-  "t": 1624477851701
-}
-```
+     <img src="https://airtake-public-data-1254153901.cos.ap-shanghai.myqcloud.com/content-platform/hestia/1634631515fc4ecfad158.png" width="80%">
 
-[![En](https://img.shields.io/badge/Docs-English-orange)](https://github.com/tuya/tuya-home-assistant/wiki/Error-code-and-Troubleshooting)[![Zh](https://img.shields.io/badge/Docs-中文-orange)](https://github.com/tuya/tuya-home-assistant/wiki/%E9%94%99%E8%AF%AF%E7%A0%81%E5%92%8C%E6%95%85%E9%9A%9C%E6%8E%92%E6%9F%A5#config)
+  4. Click the **Devices** tab > **Link Tuya App Account**. Select the correct data center from the drop-down menu in the top right corner and click **Add App Account**.
 
-[![En](https://img.shields.io/badge/Docs-English-orange)](https://github.com/tuya/tuya-home-assistant/wiki/Error-code-and-Troubleshooting)[![Zh](https://img.shields.io/badge/Docs-中文-orange)](https://github.com/tuya/tuya-home-assistant/wiki/%E9%94%99%E8%AF%AF%E7%A0%81%E5%92%8C%E6%95%85%E9%9A%9C%E6%8E%92%E6%9F%A5#config)
+     ![Image](https://airtake-public-data-1254153901.cos.ap-shanghai.myqcloud.com/content-platform/hestia/1634631514880ec6c4d6d.png)
 
-|Error Code|Error Message|Troubleshooting|
-|:----|:----|:----|
-|1004| sign invalid| Incorrect Access ID or Access Secret. Please refer to [Parameter Configuration](https://github.com/tuya/tuya-home-assistant/wiki/Install-Tuya-v2#3-enter-your-tuya-credential).
-|1106|permission deny|<ul><li> App account not linked with cloud project: On the [Tuya IoT Platform](https://iot.tuya.com/cloud/?_source=3a6f90da0e85f686f89c4f85c883e8f0), you have linked devices by using Tuya Smart or Smart Life app in your cloud project. For more information, see [Link devices by app account](https://developer.tuya.com/en/docs/iot/Platform_Configuration_smarthome?id=Kamcgamwoevrx&_source=dc23ed1ea3e6988f278404eb2d403b1a#title-3-Link%20devices%20by%20app%20account).</li><li> Incorrect username or password: Enter the correct account and password of the Tuya Smart or Smart Life app in the **Account** and **Password** fields. Note that the app account depends on which app (Tuya Smart or Smart Life) you used to link devices on the [Tuya IoT Platform](https://iot.tuya.com/cloud/).</li><li>Incorrect availability zone: See [Availability Zone](https://github.com/tuya/tuya-home-assistant/wiki/Tuya-IoT-Platform-Configuration-Guide-Using-Smart-Home-PaaS#region--available-zone-correspondence) and select the correct availability zone.</li><li>Incorrect countycode: Fill the [code](https://countrycode.org/) of the country you select on logging in to Tuya Smart or Smart Life app.</li></ul>|
-|1100|param is empty| Empty parameter of username or app. Fill the parameters refer to [Parameter Configuration](https://github.com/tuya/tuya-home-assistant/wiki/Install-Tuya-v2#3-enter-your-tuya-credential).
-|2017|schema does not exist| Incorrect app selected. Select the app you used to link devices in the cloud project.| 
-| 2406 | skill id invalid | Make sure that your cloud project on the [Tuya IoT Platform](https://iot.tuya.com/cloud/?_source=3a6f90da0e85f686f89c4f85c883e8f0) should be created after May 25, 2021. Otherwise, you need to create a new project or migrate data to a new project. For more information, see [Operation on the Tuya IoT Platform](https://developer.tuya.com/en/docs/iot/migrate-from-an-older-version?id=Kamee9wtbd00b&_source=25dc511869fe0d20fcf6b3ec25902277#title-3-Operation%20on%20the%20Tuya%20IoT%20Platform).|
-| 28841105 |No permissions. This project is not authorized to call this API| Some APIs are not authorized, please  [Subscribe](https://developer.tuya.com/en/docs/iot/applying-for-api-group-permissions?id=Ka6vf012u6q76&_source=1d24d3bb945a53149684a949e1b11c9b#title-2-Subscribe%20to%20cloud%20products) then [Authorize](https://developer.tuya.com/en/docs/iot/applying-for-api-group-permissions?id=Ka6vf012u6q76&_source=dcf59d3fe3e69d95d2907cb636175080#title-3-Authorize%20projects%20to%20call%20the%20cloud%20product). The following APIs must be subscribed for this tutorial: <ul><li>Authorization</li><li>Smart Home Devices Management</li><li>Smart Home Family Management</li><li>Smart Home Scene Linkage</li><li>Smart Home Data Service</li><li>Device status notification</li></ul>|
+  5. Scan the QR code again to link devices.
+
+<font color=black  size="4"><b>Q3: Will I be billed after the 1-year free trial of the API service expires?</b></font>
+
+- After expiration, you can renew the subscription for free. The Trial Edition allows you to use all free API services but puts limits on the quota of API calls. For more information about the quota, see [Pricing](https://developer.tuya.com/en/docs/iot/membership-service?id=K9m8k45jwvg9j).
+
+- The **Device Connection Service** offers a 1-month trial edition. After it expires, you can visit Tuya IoT Platform and click Cloud > My Services in the left navigation pane to extend your subscription to the trial edition for another 6 months.
+
+<font color=black  size="4"><b>Q4: Can I request Tuya's cloud services from an IP address outside the data center region?</b></font>
+
+Please note that data transfer across regions has a risk of violation of the data security regulations. If you request Tuya's cloud services from an IP address outside the data center region, you are at risk of illegally transferring data. For example, using an IP address in the U.S.A. to access cloud services in China's data centers will be regarded as data transfer across regions, and vice versa. Tuya will completely prohibit cross-region API calls and message subscriptions. Please deploy your cloud services properly to ensure data security.
