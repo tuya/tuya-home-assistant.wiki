@@ -10,7 +10,7 @@ How to Contribute
 * [Supported Device Categories](https://github.com/tuya/tuya-home-assistant/wiki/Supported-Device-Category?_source=f5f782752be3c4a9157ec47514d6091b)
 
 Documentation
-* [How does the Tuya v2 work](https://github.com/tuya/tuya-home-assistant/wiki/How-the-Integration-works?_source=cac6d2499e0c6c23d631655625b01dba)
+* [How the Integration works](https://github.com/tuya/tuya-home-assistant/wiki/How-the-Integration-works?_source=cac6d2499e0c6c23d631655625b01dba)
 * [Set up Home Assistant on a Raspberry Pi](https://github.com/tuya/tuya-home-assistant/wiki/Set-up-Home-Assistant-on-a-Raspberry-Pi?_source=e3c96fe0c56e532be695452020951766)
 * [Correspondence table of regions and data centers](https://github.com/tuya/tuya-home-assistant/wiki/Correspondence-table-of-regions-and-data-centers)
 * [Error Code and Troubleshooting](https://github.com/tuya/tuya-home-assistant/wiki/Error-code-and-Troubleshooting?_source=16b7d861430c5a96205b33a22ded1a29)
