@@ -2,16 +2,16 @@
 
 Welcome to the tuya-home-assistant wiki!
 
-The Tuya Home Assistant integration (Tuya v2) is developed for controlling **Powered by Tuya (PBT)** devices using the [tuya-iot-python-sdk](https://github.com/tuya/tuya-iot-python-sdk?_source=62a1c6bfafc2239bd002dced5ddcf379) (a python version of [Tuya Open API](https://developer.tuya.com/en/docs/iot/api-reference?id=Ka7qb7vhber64&_source=7e26c58cb494407c42c2fa1cbf3a03d1)), and officially maintained by the Tuya Developer Team.
+The Tuya Home Assistant integration is developed for controlling **Powered by Tuya (PBT)** devices using the [tuya-iot-python-sdk](https://github.com/tuya/tuya-iot-python-sdk?_source=62a1c6bfafc2239bd002dced5ddcf379) (a python version of [Tuya Open API](https://developer.tuya.com/en/docs/iot/api-reference?id=Ka7qb7vhber64&_source=7e26c58cb494407c42c2fa1cbf3a03d1)), and officially maintained by the Tuya Developer Team.
 
-Tuya v2 is built on Tuya's standard APIs and tackles the limits of categories and accessible control commands. We deliver more development-friendly features including virtual device debugging, official authorization, and technical supports, which will help you efficiently work on development with the Tuya ecosystem.
+Tuya integration is built on Tuya's standard APIs and tackles the limits of categories and accessible control commands. We deliver more development-friendly features including virtual device debugging, official authorization, and technical supports, which will help you efficiently work on development with the Tuya ecosystem.
 
 <!--
-In this wiki, we will show you the procedure of installing and using Tuya v2, and other reference guides.
+In this wiki, we will show you the procedure of installing and using Tuya integration, and other reference guides.
 <table>
 <thead>
   <tr>
-    <th>Tuya v2</th>
+    <th>Tuya Integration</th>
     <th>Guides</th>
   </tr>
 </thead>
@@ -22,7 +22,7 @@ In this wiki, we will show you the procedure of installing and using Tuya v2, an
   </tr>
   <tr>
     <td>Installation</td>
-    <td><a href="https://github.com/tuya/tuya-home-assistant/wiki/Installation" target="_blank" rel="noopener noreferrer">Install Tuya v2</a></td>
+    <td><a href="https://github.com/tuya/tuya-home-assistant/wiki/Installation" target="_blank" rel="noopener noreferrer">Install Tuya Integration</a></td>
   </tr>
   <tr>
     <td rowspan="7">Reference</td>
