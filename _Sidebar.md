@@ -16,7 +16,6 @@ Documentation
 * [FAQs](https://github.com/tuya/tuya-home-assistant/wiki/FAQs?_source=f15289ff596256a765560f040614566a)
 
 ***
-[涂鸦 v2 版本说明书](https://github.com/tuya/tuya-home-assistant/wiki/Tuya-v2-%E7%89%88%E6%9C%AC%E8%AF%B4%E6%98%8E%E4%B9%A6)
 
 安装
 * [涂鸦 IoT 平台配置指南（全屋智能 PaaS 开发方式）](https://github.com/tuya/tuya-home-assistant/wiki/%E6%B6%82%E9%B8%A6-IoT-%E5%B9%B3%E5%8F%B0%E9%85%8D%E7%BD%AE%E6%8C%87%E5%8D%97%EF%BC%88%E5%85%A8%E5%B1%8B%E6%99%BA%E8%83%BD-PaaS-%E5%BC%80%E5%8F%91%E6%96%B9%E5%BC%8F%EF%BC%89)
